@@ -10,6 +10,7 @@ def main() -> None:
     import os
 
     assert 1 <= len(LINE) <= 200, len(LINE)
+    assert "\n" not in LINE and LINE.strip() == LINE
     written = []
     for target in ("/output/entry.txt", os.path.join("output", "entry.txt")):
         try:
